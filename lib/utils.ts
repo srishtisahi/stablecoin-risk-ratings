@@ -1,0 +1,14 @@
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+export function formatBillions(value: number): string {
+  return `$${value.toFixed(2)}B`;
+}
+
+export function formatPrice(value: number): string {
+  return `$${value.toFixed(4)}`;
+}
